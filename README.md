@@ -12,6 +12,26 @@ python3 -m http.server 4173
 
 Depois, acesse `http://localhost:4173` e crie uma conta na tela de cadastro.
 
+## Contas de demonstração
+
+Na tela de login há dois botões para entrar sem cadastro (senha `demo123`):
+
+- **Mercado Bom Preço** (`mercado@foodloop.demo`): empresa com anúncios, pedidos recebidos e mensagens.
+- **Ana Souza** (`ana@foodloop.demo`): pessoa física com compras, favoritos e mensagens.
+
+## Área "Minha conta" (pasta `conta/`)
+
+| Página | O que faz |
+|---|---|
+| Painel | Indicadores de vendas e doações, gráfico dos últimos 7 dias, alertas (pedidos pendentes, estoque baixo, vencimento) |
+| Meus anúncios | Filtrar por situação, ajustar estoque, pausar/reativar, editar e excluir |
+| Pedidos recebidos | Confirmar → pronto → entregue, ou cancelar (o estoque volta) |
+| Minhas compras | Acompanhar o andamento, cancelar enquanto pendente, pedir de novo |
+| Favoritos | Produtos salvos com o coração |
+| Mensagens | Conversas entre compradores e anunciantes |
+| Meu impacto | Itens salvos, economia, doações e conquistas |
+| Editar perfil | Foto, dados, descrição e troca de senha |
+
 ## Funcionalidades
 
 - cadastro de **pessoa física (CPF) ou empresa (CNPJ)**, com máscaras de CPF/CNPJ e telefone;

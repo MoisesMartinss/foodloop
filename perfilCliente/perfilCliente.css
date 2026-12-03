@@ -93,3 +93,5 @@
     .order-card { grid-template-columns: auto 1fr; }
     .order-card .right { grid-column: 2; text-align: left; }
 }
+
+.side-card .bio { color: var(--ink-soft); white-space: pre-line; margin-bottom: 10px; }

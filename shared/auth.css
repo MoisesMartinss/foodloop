@@ -79,6 +79,23 @@
 }
 .password-toggle:hover { color: var(--green-700); background: var(--green-50); }
 
+.demo-box { margin-top: 28px; padding: 16px; border: 1.5px dashed var(--line); border-radius: var(--radius); background: var(--surface); }
+.demo-title { display: flex; gap: 8px; align-items: center; font-weight: 800; font-size: .9rem; color: var(--ink-soft); margin: 0 0 12px; }
+.demo-title svg { width: 18px; height: 18px; color: var(--amber-600); flex: none; }
+.demo-accounts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.demo-account {
+    display: flex; gap: 10px; align-items: center; text-align: left;
+    padding: 10px 12px; border: 1.5px solid var(--line); border-radius: var(--radius-sm);
+    background: var(--bg); font: inherit; cursor: pointer; color: var(--ink);
+}
+.demo-account > svg { width: 20px; height: 20px; color: var(--green-600); flex: none; }
+.demo-account strong { display: block; font-size: .9rem; }
+.demo-account small { color: var(--muted); font-size: .78rem; font-weight: 600; }
+.demo-account:hover { border-color: var(--green-300); background: var(--green-50); }
+.demo-hint { margin: 10px 0 0; font-size: .82rem; color: var(--muted); }
+.demo-hint code { background: var(--line-soft); padding: 1px 6px; border-radius: 6px; font-weight: 800; color: var(--ink); }
+@media (max-width: 420px) { .demo-accounts { grid-template-columns: 1fr; } }
+
 .mobile-brand { display: none; }
 
 @media (max-width: 900px) {

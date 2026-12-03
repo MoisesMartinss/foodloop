@@ -50,6 +50,11 @@
 
                 <form id="filtroForm">
                     <div class="field">
+                        <label for="categoria">Categoria</label>
+                        <select id="categoria" name="categoria"></select>
+                    </div>
+
+                    <div class="field">
                         <label for="preco">Preço máximo</label>
                         <div class="input-prefix">
                             <span>R$</span>
@@ -91,6 +96,7 @@
             </aside>
 
             <section class="results" aria-labelledby="resultsTitle">
+                <div class="pill-tabs cat-strip" id="catStrip" aria-label="Categorias"></div>
                 <div class="results-bar">
                     <div class="chips" role="tablist" aria-label="Tipo de anúncio">
                         <button type="button" class="chip is-active" data-type="" role="tab" aria-selected="true">Todos</button>
@@ -103,6 +109,7 @@
                         <select id="ordenar" class="select sort-select">
                             <option value="validade">Vence primeiro</option>
                             <option value="menorPreco">Menor preço</option>
+                            <option value="desconto">Maior desconto</option>
                             <option value="maiorPreco">Maior preço</option>
                             <option value="recentes">Mais recentes</option>
                         </select>

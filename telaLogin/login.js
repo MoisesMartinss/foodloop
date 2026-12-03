@@ -37,3 +37,11 @@ loginForm.addEventListener('submit', async function (event) {
         submitButton.textContent = 'Entrar';
     }
 });
+
+document.querySelectorAll('[data-demo]').forEach((button) => {
+    button.addEventListener('click', () => {
+        document.getElementById('email').value = button.dataset.demo;
+        document.getElementById('password').value = 'demo123';
+        loginForm.requestSubmit();
+    });
+});

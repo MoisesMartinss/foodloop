@@ -24,6 +24,7 @@
 .brand-name strong { color: var(--ink-soft); }
 
 .price-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
     padding: 16px 18px; border-radius: var(--radius);
     background: var(--green-50); margin-bottom: 12px;
 }
@@ -62,3 +63,15 @@
     .buy-box .qty-stepper { margin: 0 auto; }
     .seller-card .btn span.txt { display: none; }
 }
+
+.product-main .cat-line { margin: 0 0 6px; font-size: .78rem; font-weight: 900; letter-spacing: .05em; text-transform: uppercase; color: var(--green-600); }
+.product-main .badges { margin: 0 0 18px; }
+.product-media .fav-btn { top: 16px; right: 16px; width: 44px; height: 44px; }
+.off-pill { background: var(--red-700); color: #fff; font-weight: 900; padding: 6px 12px; border-radius: var(--radius-pill); }
+.price-row .price-old { font-size: .95rem; }
+.descricao { color: var(--ink-soft); margin: 0 0 12px; white-space: pre-line; }
+.unavailable-note { margin: 20px 0 0; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--red-100); color: var(--red-700); font-weight: 800; }
+.own-box { margin-top: 20px; }
+.own-box .own-note { margin-top: 0; }
+.own-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.seller-card .avatar { width: 52px; height: 52px; font-size: 1.1rem; }

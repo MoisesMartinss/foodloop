@@ -17,6 +17,14 @@ if (currentUser) {
             button.querySelector('.txt').textContent = 'Confirmar reserva';
         }
         renderOrderSummary(items);
+        const sellers = new Set(items.map((i) => i.product.vendedor.id)).size;
+        if (sellers > 1) {
+            const note = document.createElement('p');
+            note.className = 'split-note';
+            note.innerHTML = `${FoodLoopUI.icon('layers')}<span>Itens de ${sellers} anunciantes: serão gerados ${sellers} pedidos, um para cada.</span>`;
+            document.getElementById('checkoutItems').before(note);
+        }
+        if (items.some((i) => !i.available)) window.location.replace('carrinhoCompra.html');
         document.getElementById('checkoutForm').addEventListener('submit', finishOrder);
     }
 }
@@ -61,10 +69,12 @@ function finishOrder(event) {
     label.textContent = 'Confirmando...';
 
     try {
-        const order = FoodLoop.createOrder({ address, paymentMethod });
-        FoodLoopUI.updateCartBadges();
+        const orders = FoodLoop.createOrder({ address, paymentMethod });
+        FoodLoopUI.updateBadges();
         document.getElementById('checkoutFlow').hidden = true;
-        document.getElementById('orderId').textContent = order.id;
+        document.getElementById('successTitle').textContent = orders.length > 1 ? `${orders.length} pedidos enviados!` : 'Pedido enviado!';
+        document.getElementById('orderId').innerHTML = orders.map((o) =>
+            `<a class="order-code" href="../conta/compras.html#${encodeURIComponent(o.id)}">Nº ${FoodLoop.escapeHtml(o.id)} · ${FoodLoop.escapeHtml(o.sellerName)}</a>`).join('');
         document.getElementById('orderSuccess').hidden = false;
         window.scrollTo({ top: 0 });
     } catch (error) {

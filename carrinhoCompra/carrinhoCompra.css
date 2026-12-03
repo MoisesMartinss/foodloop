@@ -118,3 +118,10 @@
     .pay-options { grid-template-columns: minmax(0, 1fr); }
     .pay-option label { flex-direction: row; justify-content: flex-start; padding: 14px 16px; }
 }
+
+.cart-item.is-unavailable .thumb img { filter: grayscale(.85); opacity: .55; }
+.split-note { display: flex; gap: 8px; align-items: flex-start; font-size: .86rem; font-weight: 700; color: #22508a; background: #e3edf9; padding: 10px 12px; border-radius: var(--radius-sm); margin: 0 0 14px; }
+.split-note svg { width: 18px; height: 18px; flex: none; margin-top: 1px; }
+#cartWarning { margin: 0 0 14px; }
+.order-codes { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 8px 0 20px; }
+.order-codes .order-code { margin: 0; color: var(--ink); }

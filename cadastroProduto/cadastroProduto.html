@@ -14,8 +14,8 @@
         <div class="container">
             <a class="back-link" href="../paginaInicial/paginaInicial.html"><span data-icon="arrowLeft"></span>Voltar para a vitrine</a>
             <div class="page-head">
-                <h1>Anunciar um alimento</h1>
-                <p>Venda ou doe alimentos embalados e dentro da validade.</p>
+                <h1 id="pageTitle">Anunciar um alimento</h1>
+                <p id="pageSub">Venda ou doe alimentos embalados e dentro da validade.</p>
             </div>
 
             <div class="announce-layout">
@@ -60,15 +60,36 @@
                                 <input type="text" id="marca" name="marca" placeholder="Ex.: Marca A" maxlength="40" required>
                             </div>
                             <div class="field">
+                                <label for="categoria">Categoria</label>
+                                <select id="categoria" name="categoria" required></select>
+                            </div>
+                            <div class="field">
                                 <label for="validade">Data de validade</label>
                                 <input type="date" id="validade" name="validade" required>
                             </div>
-                            <div class="field span-2" id="precoField">
+                            <div class="field">
+                                <label for="estoque">Quantidade disponível</label>
+                                <input type="number" id="estoque" name="estoque" min="0" max="999" step="1" value="1" inputmode="numeric" required>
+                                <span class="hint">Baixa automática a cada pedido.</span>
+                            </div>
+                            <div class="field" id="precoField">
                                 <label for="preco">Preço por unidade</label>
                                 <div class="input-prefix">
                                     <span>R$</span>
                                     <input type="number" id="preco" name="preco" step="0.01" min="0.01" placeholder="0,00" inputmode="decimal" required>
                                 </div>
+                            </div>
+                            <div class="field" id="precoOriginalField">
+                                <label for="precoOriginal">Preço original <span class="hint">(opcional)</span></label>
+                                <div class="input-prefix">
+                                    <span>R$</span>
+                                    <input type="number" id="precoOriginal" name="precoOriginal" step="0.01" min="0" placeholder="0,00" inputmode="decimal">
+                                </div>
+                                <span class="hint" id="descontoHint">Mostra o desconto no anúncio.</span>
+                            </div>
+                            <div class="field span-2">
+                                <label for="descricao">Descrição <span class="hint">(opcional)</span></label>
+                                <textarea id="descricao" name="descricao" maxlength="400" placeholder="Ex.: Pacote lacrado de 1 kg. Retirada de segunda a sábado."></textarea>
                             </div>
                         </div>
                     </section>

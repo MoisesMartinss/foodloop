@@ -139,3 +139,5 @@
     .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
     .chip { flex: none; }
 }
+
+.cat-strip { margin-bottom: 14px; }
