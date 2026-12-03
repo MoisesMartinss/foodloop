@@ -2,7 +2,7 @@
 
 Plataforma web para pessoas e empresas venderem ou doarem alimentos embalados perto da validade.
 
-**Site publicado:** https://foodloop-unigoias.netlify.app
+**Site publicado:** https://moisesmartinss.github.io/foodloop/projeto/
 
 ## Estrutura do repositório
 
